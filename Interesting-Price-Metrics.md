@@ -18,3 +18,4 @@ These metrics provide a better measure of what you should be paying for a game t
 
 * Number of stores
 * Time since release
+* Price trend
