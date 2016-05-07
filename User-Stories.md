@@ -16,4 +16,9 @@
 
 #Shop
 * As a user, I would like to be able to view information about a selected game so that I can decide whether or not I want to buy it.
-* As a user, I would like to be able to view a game's historical price information so that I can see the trends in prices of the game in question across game dealers.
+* As a user, I would like to be able to view a game's historical price information so that I can make a better informed decision about my purchase
+
+#Price Information
+* As a user, I would like to be able to identify which retailer has the game available for the cheapest price so I can buy the cheapest copy of the game
+* As a user, I would like to be able to identify if the current lowest price for the game is a 'good price' so I can decide whether I am getting a good deal or not
+* As a user, I would like to be able to identify whether I am likely to get a better deal if I wait a little longer so I can decide whether I should wait to purchase a game
