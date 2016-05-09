@@ -1,4 +1,4 @@
-#Browse
+#Search
 * As a user, I would like to be able to search for a specific game so that I find out more about it, add it to my collection, add it to my waitlist, or share it with a friend.
 
 #Waitlist
@@ -12,7 +12,6 @@
 #Browse
 * As a user, I would like to be able to browse a list of deals recommended to me so that I can discover new games that are on sale and might appeal to me.
 * As a user, I would like to be able to browse a list of special deals involving bundles and giveaways so that I can discover especially good deals for games that might appeal to me.
-
 
 #Shop
 * As a user, I would like to be able to view information about a selected game so that I can decide whether or not I want to buy it.
