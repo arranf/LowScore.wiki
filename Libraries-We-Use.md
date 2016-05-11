@@ -6,7 +6,7 @@ Would recommend the tutorials [here by the author of the library](https://inthec
 Used to load images asynchronously and also populate images in notifications. 
 Would recommend the link in the heading for basic examples and usage but [Futurestudio's series](https://futurestud.io/blog/picasso-getting-started-simple-loading) if you need more examples.
 
-## [Butterknife](http://jakewharton.github.io/butterknife/)
+## [ButterKnife](http://jakewharton.github.io/butterknife/)
 Used annotations reduce the amount of repetitive code and keep things sane. `@Onclick` for onclick handlers rather than anonymous classes. `@BindView(R.id.text)` rather than findViewById(R.id.text)`. Helps keeps things organised!
 
 ## [GSON](https://github.com/google/gson)
