@@ -1,3 +1,7 @@
+# A Quick Note on Libraries
+[This blog post](http://www.sureshjoshi.com/mobile/4-rules-to-picking-android-libraries/) is a fantastic overview of the state of Android libraries. In summary there are *tons* out there, many are untested and not useful, and so it comes down to a few largely used helpful ones. We use quite a few of them and I imagine we'll use many of the others listed in that post eventually.
+
+# The Libraries
 ## [Retrofit](http://square.github.io/retrofit/) (v2)
 A networking library, used for all of our REST requests. Find the endpoint classes in `networking` and the objects that are returned in `model`.
 Would recommend the tutorials [here by the author of the library](https://inthecheesefactory.com/blog/retrofit-2.0/en) and [here by FutureStudio](https://futurestud.io/blog/retrofit-getting-started-and-android-client)
